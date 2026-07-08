@@ -1,0 +1,12 @@
+.todos .filters .active, .todos .filters span:hover {
+    border-bottom: 2px solid red;
+    cursor: pointer;
+}
+
+.todos .filters span {
+    cursor: pointer;
+}
+.todo-list .todo-item .completed {
+    text-decoration: line-through;
+    color: gray;
+}
